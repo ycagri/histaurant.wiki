@@ -35,25 +35,25 @@ Want to learn more about what Histaurant does with any information we collect? C
 
 [2. HOW DO WE PROCESS YOUR INFORMATION?](#2-how-do-we-process-your-information)
 
-[3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?](3-when-and-with-whom-do-we-share-your-personal-information)
+[3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?](#3-when-and-with-whom-do-we-share-your-personal-information)
 
-[4. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?](4-do-we-use-cookies-and-other-tracking-technologies)
+[4. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?](#4-do-we-use-cookies-and-other-tracking-technologies)
 
-[5. HOW LONG DO WE KEEP YOUR INFORMATION?](5-how-long-do-we-keep-your-information)
+[5. HOW LONG DO WE KEEP YOUR INFORMATION?](#5-how-long-do-we-keep-your-information)
 
-[6. HOW DO WE KEEP YOUR INFORMATION SAFE?](6-how-do-we-keep-your-information-safe)
+[6. HOW DO WE KEEP YOUR INFORMATION SAFE?](#6-how-do-we-keep-your-information-safe)
 
-[7. WHAT ARE YOUR PRIVACY RIGHTS?](7-what-are-your-privacy-rights)
+[7. WHAT ARE YOUR PRIVACY RIGHTS?](#7-what-are-your-privacy-rights)
 
-[8. CONTROLS FOR DO-NOT-TRACK FEATURES](8-controls-for-do-not-track-features)
+[8. CONTROLS FOR DO-NOT-TRACK FEATURES](#8-controls-for-do-not-track-features)
 
-[9. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](9-do-california-residents-have-specific-privacy-rights)
+[9. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](#9-do-california-residents-have-specific-privacy-rights)
 
-[10. DO WE MAKE UPDATES TO THIS NOTICE?](10-do-we-make-updates-to-this-notice)
+[10. DO WE MAKE UPDATES TO THIS NOTICE?](#10-do-we-make-updates-to-this-notice)
 
-[11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](11-how-can-you-contact-us-about-this-notice)
+[11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#11-how-can-you-contact-us-about-this-notice)
 
-[12. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?](12-how-can-you-review,-update,-or-delete-the-data-we-collect-from-you)
+[12. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?](#12-how-can-you-review,-update,-or-delete-the-data-we-collect-from-you)
 
 ## 1. WHAT INFORMATION DO WE COLLECT?
 
